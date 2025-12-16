@@ -1,0 +1,45 @@
+
+*{
+  margin-left: 10;
+  padding-left: 10;
+  box-sizing: border-box;
+}
+.card-container{
+ min-height: 100vh;
+ padding: 30px;
+ margin-left: 25px;
+}
+.card-container h1{
+  text-align: center;
+  
+  margin-bottom: 25px;
+  color :rgb(6, 92, 63)
+}
+.card-wrap{
+  max-width: 500px;
+  margin: 0 auto;
+  justify-content: space-around;
+  display:flex;
+  
+}
+.del-button{
+  color: red;
+  margin-left: 300px;
+  background-color: white;
+  font-size: 25px;
+}
+.card-cont{
+ margin:10px;
+border-color: 1px solid black;
+background-color: white;
+padding: 30px;
+
+}
+.card-cont h4, p {
+  color: rgb(26, 26, 29);
+  background-color: white;
+  text-align: center;
+}
+*{
+  background-color: rgb(162, 209, 209);
+}
